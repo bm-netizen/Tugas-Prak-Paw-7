@@ -220,8 +220,27 @@ Bonus frontend React tidak dikerjakan. CORS sudah diaktifkan di backend (subscri
 
 ## Screenshot
 
-> Ganti dengan screenshot milikmu.
+### Server berjalan
 
 ![pserve berjalan](screenshots/pserve.png)
-![Pengujian endpoint](screenshots/curl.png)
-![Hasil pytest](screenshots/pytest.png)
+
+### Pengujian endpoint (cURL)
+
+**GET** — daftar buku, filter `author_id`, dan detail penulis:
+
+![GET](screenshots/curl_get.png)
+
+**POST, PUT, DELETE** — tambah buku, ubah stok, dan hapus buku (soft delete, `204 No Content`):
+
+![POST, PUT, DELETE](screenshots/curl_crud.png)
+
+**Validasi gagal (400)** — ISBN tidak valid, field wajib kosong, dan harga negatif:
+
+![Validasi gagal](screenshots/curl_validasi.png)
+
+### Hasil pytest
+
+28 test lulus.
+
+![Daftar test](screenshots/pytest_daftar.png)
+![Ringkasan pytest](screenshots/pytest_ringkasan.png)
