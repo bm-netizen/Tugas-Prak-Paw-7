@@ -1,0 +1,2 @@
+include *.md *.ini .env.example
+recursive-include books_api *.mako *.py
